@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#522133">
+  <meta name="description" content="Бисквит LOFT — кондитерская в Иванове. Десерты к кофе, сладкие подарки и торты к празднику.">
+  <title>Бисквит LOFT — кондитерская в Иванове</title>
+  <link rel="icon" href="assets/brand.webp" type="image/webp">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="intro" hidden aria-hidden="true">
+    <div class="intro-card">
+      <div class="intro-cake"><i></i><i></i><i></i></div>
+      <p class="intro-brand">Бисквит LOFT</p>
+      <p class="intro-note">Сейчас будет сладко</p>
+    </div>
+  </div>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+  <header class="header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Бисквит LOFT, в начало">
+        <img src="assets/brand.webp" alt="" width="44" height="44">
+        <span>Бисквит <b>LOFT</b></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span class="sr-only">Меню</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+        <a href="#desserts">Витрина</a>
+        <a href="#cakes">Торты на заказ</a>
+        <a href="#visit">Как найти</a>
+      </nav>
+      <a class="header-link" href="https://vk.me/biscuit.loft" target="_blank" rel="noopener">Написать в ВК</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <figure class="hero-figure">
+          <div class="hero-media">
+            <img class="hero-photo" src="assets/hero.webp" width="1080" height="1120" alt="Торт Бисквит LOFT, украшенный клубникой и зелёным кремом" fetchpriority="high">
+          </div>
+          <figcaption class="hero-note">Иваново, Жиделёва, 1</figcaption>
+        </figure>
+        <div class="hero-content">
+          <p class="eyebrow hero-label">Кондитерская в Иванове</p>
+          <h1 id="hero-title">Загляните<br>на сладкое</h1>
+          <p class="hero-description">Десерты к кофе, сладкие подарки<br class="desktop-break"> и торты к празднику.</p>
+          <div class="actions">
+            <a class="button button-pink" href="#desserts">Смотреть витрину</a>
+            <a class="text-link" href="#cakes">Заказать торт</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="desserts" aria-labelledby="desserts-title">
+      <div class="wrap collection-inner">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Витрина</p>
+            <h2 id="desserts-title">Что к кофе?</h2>
+          </div>
+          <p>Десерты к чашке кофе и подарочные наборы. Откройте карточку, чтобы уточнить наличие.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Разделы витрины">
+          <button type="button" data-filter="all" aria-pressed="true">Все десерты</button>
+          <button type="button" data-filter="pastry" aria-pressed="false">Пирожные</button>
+          <button type="button" data-filter="gift" aria-pressed="false">Наборы</button>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div class="product-grid">
+          <article class="product" data-category="pastry" style="--card-color: #e8baaf">
+            <button type="button" class="product-button" aria-haspopup="dialog" data-product="honey">
+              <span class="product-media"><img src="assets/honey.webp" width="720" height="790" alt="" loading="lazy"></span>
+              <span class="product-caption"><span><strong>Медовое с вишней</strong><small>Медовые коржи · вишня</small></span><span class="product-plus" aria-hidden="true">+</span></span>
+            </button>
+          </article>
+          <article class="product" data-category="pastry" style="--card-color: #f0ceb7">
+            <button type="button" class="product-button" aria-haspopup="dialog" data-product="profiteroles">
+              <span class="product-media"><img src="assets/profiteroles.webp" width="720" height="790" alt="" loading="lazy"></span>
+              <span class="product-caption"><span><strong>Профитроли</strong><small>Крем дипломат · клубника</small></span><span class="product-plus" aria-hidden="true">+</span></span>
+            </button>
+          </article>
+          <article class="product" data-category="gift" style="--card-color: #e5adc1">
+            <button type="button" class="product-button" aria-haspopup="dialog" data-product="macarons">
+              <span class="product-media"><img src="assets/macarons.webp" width="720" height="790" alt="" loading="lazy"></span>
+              <span class="product-caption"><span><strong>Макарон и безе</strong><small>Подарочный набор</small></span><span class="product-plus" aria-hidden="true">+</span></span>
+            </button>
+          </article>
+          <article class="product" data-category="pastry" style="--card-color: #c9a18f">
+            <button type="button" class="product-button" aria-haspopup="dialog" data-product="kartoshka">
+              <span class="product-media"><img src="assets/kartoshka.webp" width="720" height="790" alt="" loading="lazy"></span>
+              <span class="product-caption"><span><strong>Пирожное «Картошка»</strong><small>С вишней</small></span><span class="product-plus" aria-hidden="true">+</span></span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cake-section" id="cakes" aria-labelledby="cakes-title">
+      <div class="wrap cake-inner">
+        <div class="cake-heading">
+          <p class="eyebrow">Торты на заказ</p>
+          <h2 id="cakes-title">Торт по вашему поводу</h2>
+          <p class="compare-hint" id="compare-hint">Потяните ползунок, чтобы сравнить торты</p>
+        </div>
+        <div class="cake-comparison">
+          <button class="cake-choice cake-choice-left" type="button" data-split="100" aria-pressed="false" aria-controls="cake-split">
+            <span class="cake-choice-mark" aria-hidden="true"></span>
+            <strong>Шоколадные потёки</strong>
+            <span class="cake-choice-description">Кремовый бортик и шоколадная глазурь</span>
+          </button>
+          <div class="compare-stage">
+            <div class="compare-frame">
+              <img class="compare-image compare-right" src="assets/cakeberry.webp" width="1040" height="960" alt="Торт с венком из крема и свежей клубникой" loading="lazy" draggable="false">
+              <img class="compare-image compare-left" src="assets/celebration.webp" width="1040" height="960" alt="Высокий светлый торт с шоколадными потёками и кремовым бортиком" loading="lazy" draggable="false">
+              <span class="compare-divider" aria-hidden="true"></span>
+            </div>
+            <span class="compare-grip" aria-hidden="true"></span>
+            <input id="cake-split" class="compare-range" type="range" min="0" max="100" value="50" step="1" aria-label="Сравнить оформление тортов" aria-valuetext="Оба оформления поровну" aria-describedby="compare-hint">
+          </div>
+          <button class="cake-choice cake-choice-right" type="button" data-split="0" aria-pressed="false" aria-controls="cake-split">
+            <span class="cake-choice-mark" aria-hidden="true"></span>
+            <strong>Клубничный венок</strong>
+            <span class="cake-choice-description">Свежие ягоды и зелёный крем</span>
+          </button>
+        </div>
+        <div class="cake-order">
+          <p>Расскажите о празднике, и мы обсудим начинку и оформление.</p>
+          <button class="button button-pink" type="button" data-order aria-haspopup="dialog">Обсудить торт</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-inner">
+        <div class="visit-content">
+          <p class="eyebrow">Как найти</p>
+          <h2 id="visit-title">Увидимся<br>на&nbsp;Жиделёва</h2>
+          <p>В центре Иванова, на территории фабрики НИМ.</p>
+          <address>Иваново, ул. Жиделёва, 1<br><a href="tel:+79203798888">+7 (920) 379-88-88</a></address>
+          <div class="actions">
+            <a class="button button-dark" href="https://yandex.ru/maps/org/biskvit_loft/211327226738/" target="_blank" rel="noopener">Открыть карту</a>
+            <a class="text-link" href="https://vk.ru/biscuit.loft" target="_blank" rel="noopener">Группа ВКонтакте</a>
+          </div>
+        </div>
+        <figure class="visit-figure">
+          <img src="assets/interior.webp" width="900" height="875" alt="Кирпичная стена, тёплые лампы и витрина десертов в кондитерской" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <figure class="wrap footer-scene">
+      <img src="assets/neon.webp" width="1458" height="486" alt="Неоновая вывеска Biscuit Loft среди зелени и белых птиц" loading="lazy">
+      <figcaption class="footer-caption">До встречи за кофе</figcaption>
+    </figure>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Бисквит LOFT, в начало"><img src="assets/brand.webp" alt="" width="44" height="44" loading="lazy"><span>Бисквит <b>LOFT</b></span></a>
+      <a href="tel:+79203798888">+7 (920) 379-88-88</a>
+      <a href="https://vk.ru/biscuit.loft" target="_blank" rel="noopener">ВКонтакте</a>
+      <a class="footer-top" href="#top">К началу</a>
+    </div>
+  </footer>
+
+  <dialog class="details" id="details" aria-labelledby="details-title">
+    <div class="details-panel">
+      <form method="dialog"><button type="submit" class="dialog-close" aria-label="Закрыть">×</button></form>
+      <img class="details-image" src="assets/honey.webp" width="720" height="790" alt="">
+      <div class="details-copy">
+        <p class="eyebrow" id="details-label"></p>
+        <h2 id="details-title"></h2>
+        <p id="details-description"></p>
+        <div class="actions">
+          <a class="button button-dark" id="details-action" href="https://vk.me/biscuit.loft" target="_blank" rel="noopener">Написать в ВК</a>
+          <a class="text-link" href="tel:+79203798888">Позвонить</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
